@@ -7,7 +7,7 @@ Para executar todos os passos a seguir serão executados no terminal do git, sen
 Para baixar o projeto abra o **Git Bash** e entre na pasta onde desejar salvar. Em seguida digite o comando:
 
 ```
-   git clone  git@github.com:barileao/arqcomp_assembly.git
+git clone  git@github.com:barileao/arqcomp_assembly.git
 ```
 Após baixar o projeto entre na pasta com o comando **cd <nome_da_pasta>**. 
 
@@ -16,7 +16,7 @@ Após baixar o projeto entre na pasta com o comando **cd <nome_da_pasta>**.
 A partir de agora qualquer modificação feita nesta pasta o git detectará. Crie e edite os arquivos necessários para o envio ao repositório e em seguida vá ao terminal **Git Bash** e digite o comando:
 
 ```
-   git status
+git status
 ```
 Este comando exibe todas as modificações que foram feitas na pasta. Como exemplo, o arquivo **parte1.txt** foi renomeado para **parte1.s**. O git status exibiria as informações abaixo:
 
@@ -41,7 +41,7 @@ no changes added to commit (use "git add" and/or "git commit -a")
 Para enviar essa nova modificação ao repositório digite o comando:
 
 ```
-   git add .
+git add .
 ```
 
 O ponto no final do comando adiciona todos os arquivos modificados, ou seja, caso tivessem ocorrido modificações em mais de um arquivo todos seriam adicionados. O comando **add** diz para o git quais arquivos serão salvos e posteriomente enviados ao repositório.
@@ -49,13 +49,13 @@ O ponto no final do comando adiciona todos os arquivos modificados, ou seja, cas
 Em seguida, para salvar a modificação digite o comando:
 
 ```
-   git commit -m "<mensagem>"
+git commit -m "<mensagem>"
 ```
 
 Este comando salva de fato a modificação no git da sua máquina. Para enviá-la para o **github** digite o comando:
 
 ```
-   git push origin master
+git push origin master
 ```
 
 Estes são os passo básicos para enviar coisas ao repositório. 
@@ -65,7 +65,7 @@ Estes são os passo básicos para enviar coisas ao repositório.
 Quando se trabalha em equipe usando o git é necessário baixar as atualizações que vão sendo feitas pelos integrantes do projeto. Para atualizar o código que está na sua máquina basta digitar o comando:
 
 ```
-   git pull origin master
+git pull origin master
 ```
 
 
